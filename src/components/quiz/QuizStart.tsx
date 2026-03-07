@@ -22,7 +22,7 @@ const QuizStart = forwardRef<HTMLDivElement, QuizStartProps>(({ onStart }, ref) 
       />
       <h1 className="text-3xl md:text-4xl font-extrabold text-foreground leading-tight mb-4">
         Descubra Como Começar Sua{" "}
-        <span className="bg-clip-text text-transparent quiz-gradient">
+        <span className="quiz-gradient-text">
           Renda Extra
         </span>{" "}
         na Internet

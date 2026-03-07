@@ -97,6 +97,12 @@
   .quiz-gradient {
     background: var(--quiz-gradient);
   }
+  .quiz-gradient-text {
+    background: var(--quiz-gradient);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
   .quiz-gradient-secondary {
     background: var(--quiz-gradient-secondary);
   }
