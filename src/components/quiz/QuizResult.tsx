@@ -86,7 +86,9 @@ const QuizResult = forwardRef<HTMLDivElement>((_, ref) => {
 
           {/* CTA */}
           <a
-            href="#"
+            href="https://pay.kirvano.com/8b98b94d-c922-4712-89d0-b7b909eb3c07"
+            target="_blank"
+            rel="noopener noreferrer"
             className="block w-full quiz-gradient text-primary-foreground font-bold text-lg text-center px-8 py-4 rounded-xl shadow-elevated hover:scale-[1.02] transition-transform duration-200"
           >
             Quero Começar Minha Renda Extra Agora
