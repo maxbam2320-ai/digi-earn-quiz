@@ -1,3 +1,4 @@
+import { forwardRef } from "react";
 import { motion } from "framer-motion";
 import { Question } from "./QuizData";
 
@@ -7,11 +8,12 @@ interface QuizQuestionProps {
   onAnswer: (answer: string) => void;
 }
 
-const QuizQuestion = ({ question, totalQuestions, onAnswer }: QuizQuestionProps) => {
+const QuizQuestion = forwardRef<HTMLDivElement, QuizQuestionProps>(({ question, totalQuestions, onAnswer }, ref) => {
   const progress = (question.id / totalQuestions) * 100;
 
   return (
     <motion.div
+      ref={ref}
       key={question.id}
       initial={{ opacity: 0, x: 40 }}
       animate={{ opacity: 1, x: 0 }}
@@ -19,7 +21,6 @@ const QuizQuestion = ({ question, totalQuestions, onAnswer }: QuizQuestionProps)
       transition={{ duration: 0.3 }}
       className="max-w-lg mx-auto px-4 w-full"
     >
-      {/* Progress */}
       <div className="mb-8">
         <div className="flex justify-between text-sm text-muted-foreground mb-2">
           <span>Pergunta {question.id} de {totalQuestions}</span>
@@ -55,6 +56,8 @@ const QuizQuestion = ({ question, totalQuestions, onAnswer }: QuizQuestionProps)
       </div>
     </motion.div>
   );
-};
+});
+
+QuizQuestion.displayName = "QuizQuestion";
 
 export default QuizQuestion;

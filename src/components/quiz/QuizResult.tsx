@@ -1,3 +1,4 @@
+import { forwardRef } from "react";
 import { motion } from "framer-motion";
 import { CheckCircle, Rocket, Home, Smartphone, Zap } from "lucide-react";
 
@@ -8,9 +9,10 @@ const benefits = [
   { icon: Smartphone, text: "Acesso imediato ao conteúdo" },
 ];
 
-const QuizResult = () => {
+const QuizResult = forwardRef<HTMLDivElement>((_, ref) => {
   return (
     <motion.div
+      ref={ref}
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       className="max-w-lg mx-auto px-4 w-full"
@@ -97,6 +99,8 @@ const QuizResult = () => {
       </motion.div>
     </motion.div>
   );
-};
+});
+
+QuizResult.displayName = "QuizResult";
 
 export default QuizResult;
