@@ -1,3 +1,4 @@
+import { forwardRef } from "react";
 import { motion } from "framer-motion";
 import heroImg from "@/assets/quiz-hero.png";
 
@@ -5,9 +6,10 @@ interface QuizStartProps {
   onStart: () => void;
 }
 
-const QuizStart = ({ onStart }: QuizStartProps) => {
+const QuizStart = forwardRef<HTMLDivElement, QuizStartProps>(({ onStart }, ref) => {
   return (
     <motion.div
+      ref={ref}
       initial={{ opacity: 0, y: 20 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -20 }}
@@ -37,6 +39,8 @@ const QuizStart = ({ onStart }: QuizStartProps) => {
       </button>
     </motion.div>
   );
-};
+});
+
+QuizStart.displayName = "QuizStart";
 
 export default QuizStart;
