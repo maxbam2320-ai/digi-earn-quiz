@@ -113,3 +113,10 @@
     box-shadow: var(--shadow-elevated);
   }
 }
+
+/* Hide the complete Lovable badge, including its floating close button, on every page. */
+#lovable-badge {
+  display: none !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}
