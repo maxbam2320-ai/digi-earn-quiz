@@ -1,73 +1,115 @@
-# Welcome to your Lovable project
+# Renda Digital Rápida
 
-## Project info
+Crie um quiz interativo, profissional e persuasivo sobre "Como Fazer Renda Extra em Casa com Marketing Digital". O objetivo do quiz é engajar o usuário, mostrar que ele pode ganhar dinheiro online e no final apresentar uma oferta do produto digital.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+O quiz deve ter design moderno, visual limpo, linguagem simples e foco em conversão.
 
-## How can I edit this code?
+Estrutura do Quiz:
 
-There are several ways of editing your application.
+Página Inicial:
+Título: Descubra Como Começar Sua Renda Extra na Internet
+Subtítulo: Responda algumas perguntas rápidas e descubra como começar no marketing digital mesmo sendo iniciante.
 
-**Use Lovable**
+Botão: Começar Quiz
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+Perguntas do Quiz:
 
-Changes made via Lovable will be committed automatically to this repo.
+Pergunta 1:
+Você já tentou ganhar dinheiro na internet?
 
-**Use your preferred IDE**
+Opções:
+Nunca tentei
+Já tentei mas não tive resultados
+Já conheço um pouco de marketing digital
+Já ganho algum dinheiro online
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+Pergunta 2:
+Quanto tempo por dia você poderia dedicar para criar uma renda extra?
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+Opções:
+30 minutos por dia
+1 hora por dia
+2 horas por dia
+Mais de 2 horas por dia
 
-Follow these steps:
+Pergunta 3:
+Qual dessas opções mais chama sua atenção?
+
+Opções:
+Trabalhar de casa
+Ter uma renda extra online
+Criar conteúdo na internet
+Ganhar comissões divulgando produtos
+
+Pergunta 4:
+Você gostaria de aprender um método simples para começar no marketing digital usando apenas celular ou computador?
+
+Opções:
+Sim, quero aprender
+Talvez
+Tenho curiosidade
+Com certeza
+
+Pergunta 5:
+Se existisse um guia simples mostrando o passo a passo para começar no marketing digital, você teria interesse?
+
+Opções:
+Sim
+Claro
+Com certeza
+Quero aprender
+
+Página de Resultado:
+
+Título:
+Seu Perfil Mostra Que Você Pode Começar no Marketing Digital
+
+Texto:
+Com base nas suas respostas, você tem potencial para começar a gerar renda extra utilizando estratégias simples de marketing digital. Muitas pessoas estão começando do zero e aprendendo a usar redes sociais e plataformas digitais para criar novas oportunidades de renda.
+
+Apresente o produto como solução:
+
+Oferta:
+Guia Renda Extra com Marketing Digital
+
+Descrição:
+Um guia completo que ensina passo a passo como iniciar no marketing digital, escolher nichos lucrativos, divulgar produtos como afiliado e usar redes sociais para atrair pessoas e gerar renda online.
+
+Benefícios:
+Aprenda mesmo começando do zero
+Estratégias simples e práticas
+Método que pode ser feito de casa
+Acesso imediato ao conteúdo
+
+Preço:
+Apenas R$19,90
+
+Adicionar um botão grande de compra no final:
+
+Botão:
+Quero Começar Minha Renda Extra Agora
+
+O design do quiz deve ser moderno, profissional e otimizado para conversão, com cores chamativas, layout limpo e experiência simples para o usuário.
+
+This project was built with [Lovable](https://lovable.dev).
+
+**Live app**: https://digi-earn-quiz.lovable.app
+
+## Build with Lovable
+
+Continue developing this project in the [Lovable editor](https://lovable.dev/projects/fe6a0cd6-3971-4cc6-902a-9efd6d6f8553).
+
+- **Ship faster**: describe what you want to build and Lovable handles the code.
+- **Stay in sync**: every change made in Lovable is committed straight to this repository.
+- **Full ownership**: this code is yours. Push to `main` on GitHub and your changes sync back into Lovable, ready for your next prompt.
+
+## Development
+
+Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
 
 ```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
-
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
-
-# Step 3: Install the necessary dependencies.
+git clone <this-repository-url>
+cd <repository-name>
 npm i
-
-# Step 4: Start the development server with auto-reloading and an instant preview.
 npm run dev
 ```
-
-**Edit a file directly in GitHub**
-
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
-
-**Use GitHub Codespaces**
-
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
-
-## What technologies are used for this project?
-
-This project is built with:
-
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
