@@ -1,53 +1,75 @@
 export interface Question {
   id: number;
   question: string;
+  helper: string;
   options: string[];
 }
 
 export const questions: Question[] = [
   {
     id: 1,
-    question: "Você já tentou ganhar dinheiro na internet?",
+    question: "O que você mais gostaria de aprender sobre marketing digital?",
+    helper: "Vamos começar pelo seu principal objetivo.",
     options: [
-      "Nunca tentei",
-      "Já tentei mas não tive resultados",
-      "Já conheço um pouco de marketing digital",
-      "Já ganho algum dinheiro online",
+      "Conhecer formas de divulgar produtos online",
+      "Aprender a criar conteúdo para redes sociais",
+      "Entender como funciona o trabalho como afiliado",
+      "Conhecer melhor o marketing digital antes de decidir",
     ],
   },
   {
     id: 2,
-    question: "Quanto tempo por dia você poderia dedicar para criar uma renda extra?",
+    question: "Como você descreveria sua experiência hoje?",
+    helper: "Não existe resposta certa ou errada.",
     options: [
-      "30 minutos por dia",
-      "1 hora por dia",
-      "2 horas por dia",
-      "Mais de 2 horas por dia",
+      "Estou começando do zero",
+      "Já pesquisei, mas ainda não coloquei em prática",
+      "Já tentei algumas estratégias",
+      "Já tenho alguma experiência",
     ],
   },
   {
     id: 3,
-    question: "Qual dessas opções mais chama sua atenção?",
+    question: "Qual é sua maior dificuldade neste momento?",
+    helper: "Escolha o ponto que mais combina com sua situação.",
     options: [
-      "Trabalhar de casa",
-      "Ter uma renda extra online",
-      "Criar conteúdo na internet",
-      "Ganhar comissões divulgando produtos",
+      "Não sei por onde começar",
+      "Tenho dificuldade para escolher um produto ou nicho",
+      "Não sei como divulgar e alcançar pessoas",
+      "Tenho dificuldade para organizar um plano de ação",
     ],
   },
   {
     id: 4,
-    question: "Você gostaria de aprender um método simples para começar no marketing digital usando apenas celular ou computador?",
+    question: "O que você já tentou para aprender ou começar?",
+    helper: "Isso ajuda a entender o que pode ser útil no seu próximo passo.",
     options: [
-      "Sim, quero aprender",
-      "Talvez",
-      "Tenho curiosidade",
-      "Com certeza",
+      "Ainda não tentei nada",
+      "Assisti a vídeos e conteúdos gratuitos",
+      "Segui dicas, mas fiquei sem um roteiro claro",
+      "Já fiz cursos ou coloquei estratégias em prática",
     ],
   },
   {
     id: 5,
-    question: "Se existisse um guia simples mostrando o passo a passo para começar no marketing digital, você teria interesse?",
-    options: ["Sim", "Claro", "Com certeza", "Quero aprender"],
+    question: "O que mais dificulta sua decisão de começar?",
+    helper: "Queremos entender o obstáculo principal, sem julgamentos.",
+    options: [
+      "Falta de orientação passo a passo",
+      "Pouco tempo disponível",
+      "Não sei em quais informações confiar",
+      "Insegurança sobre como aplicar o que aprendo",
+    ],
+  },
+  {
+    id: 6,
+    question: "Qual formato de aprendizado funciona melhor para você?",
+    helper: "Última pergunta antes de preparar seu resumo.",
+    options: [
+      "Um guia escrito, organizado por etapas",
+      "Exemplos práticos para acompanhar",
+      "Uma visão geral para entender o processo",
+      "Ainda estou descobrindo",
+    ],
   },
 ];
